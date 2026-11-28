@@ -1,0 +1,118 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : strings.xml
+ Description : Textes de l'application (en français)
+ Responsable(s) :
+ - BOUSSAK Abderrahman
+ - BOUSSAK Abdellah
+ - EL OUALI Ahmed
+-->
+<resources>
+    <string name="app_name">Khadamat</string>
+
+    <!-- Titres des écrans (ActionBar) -->
+    <string name="title_login">Connexion</string>
+    <string name="title_service_search">Recherche de service</string>
+    <string name="title_booking">Demandes de service</string>
+
+    <!-- Boutons communs -->
+    <string name="btn_login">Se connecter</string>
+    <string name="btn_create_account">Créer un compte</string>
+    <string name="btn_register">S\'inscrire</string>
+    <string name="btn_accept">Accepter</string>
+    <string name="btn_refuse">Refuser</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="btn_confirm">Confirmer</string>
+    <string name="btn_yes">Oui</string>
+    <string name="btn_no">Non</string>
+    <string name="btn_ok">OK</string>
+
+    <!-- Champs communs -->
+    <string name="label_email">Email</string>
+    <string name="label_password">Mot de passe</string>
+    <string name="label_nom">Nom</string>
+    <string name="label_prenom">Prénom</string>
+    <string name="label_telephone">Téléphone</string>
+
+    <!-- Rôles -->
+    <string name="role_client">Client</string>
+    <string name="role_prestataire">Prestataire</string>
+
+    <!-- Menus -->
+    <string name="menu_logout">Déconnexion</string>
+    <string name="menu_about">À propos</string>
+    <string name="menu_call">Appeler le prestataire</string>
+    <string name="menu_city">Voir la ville</string>
+    <string name="dialog_about_title">À propos de Khadamat</string>
+    <string name="dialog_about_message">Khadamat met en relation des clients avec des prestataires de services à domicile (plomberie, électricité, ménage, réparation).\n\nGroupe G8 : EL OUALI Ahmed, BOUSSAK Abdellah, BOUSSAK Abderrahman.</string>
+
+    <!-- LoginActivity -->
+    <string name="login_title">Bienvenue sur Khadamat</string>
+    <string name="login_subtitle">Vos services à domicile, en quelques clics</string>
+    <string name="hint_login_email">Email ou nom d\'utilisateur</string>
+    <string name="hint_login_password">Mot de passe (5 caractères minimum)</string>
+    <string name="login_role_label">Se connecter en tant que :</string>
+    <string name="login_no_account">Pas encore de compte ?</string>
+    <string name="msg_login_empty">Veuillez saisir votre email ou nom d\'utilisateur</string>
+    <string name="msg_password_short">Le mot de passe doit contenir au moins 5 caractères</string>
+
+    <!-- RegisterActivity -->
+    <string name="register_title">Créer un compte</string>
+    <string name="register_type_label">Type de compte :</string>
+    <string name="hint_cin">Numéro de CIN</string>
+    <string name="hint_prix_proposer">Tarif proposé (MAD)</string>
+    <string name="register_profession_label">Type de service proposé :</string>
+    <string name="register_photo_label">Photo de profil (appuyez pour choisir)</string>
+    <string name="prof_plombier">Plomberie</string>
+    <string name="prof_electricien">Électricité</string>
+    <string name="prof_menage">Ménage</string>
+    <string name="prof_reparation">Réparation</string>
+    <string name="msg_fields_empty">Veuillez remplir tous les champs obligatoires</string>
+    <string name="msg_email_invalid">Adresse email invalide</string>
+    <string name="msg_phone_invalid">Le numéro de téléphone doit contenir 10 chiffres</string>
+    <string name="msg_cin_empty">Veuillez saisir votre numéro de CIN</string>
+    <string name="msg_prix_invalid">Veuillez saisir un tarif valide</string>
+    <string name="msg_photo_soon">Choix de la photo disponible prochainement</string>
+    <string name="msg_register_success">Compte créé avec succès !</string>
+
+    <!-- ServiceSearchActivity -->
+    <string name="welcome_message">Bienvenue, %1$s</string>
+    <string name="search_category_label">Catégorie de service :</string>
+    <string name="cat_all">Toutes les catégories</string>
+    <string name="search_select_hint">Touchez un prestataire pour voir ses détails</string>
+    <string name="provider_price_format">%1$s • %2$s MAD</string>
+    <string name="provider_details_format">Nom : %1$s\nService : %2$s\nVille : %3$s\nTarif proposé : %4$s MAD\nTéléphone : %5$s</string>
+    <string name="btn_pick_date">Choisir la date</string>
+    <string name="btn_pick_time">Choisir l\'heure</string>
+    <string name="date_chosen">Date : %1$s</string>
+    <string name="time_chosen">Heure : %1$s</string>
+    <string name="btn_more_actions">Plus d\'actions</string>
+    <string name="btn_request_service">Demander ce service</string>
+    <string name="msg_select_date">Veuillez choisir la date</string>
+    <string name="msg_select_time">Veuillez choisir l\'heure</string>
+    <string name="dialog_request_title">Confirmer la demande</string>
+    <string name="dialog_request_message">Envoyer une demande à %1$s pour le %2$s à %3$s ?</string>
+    <string name="msg_request_sent">Demande envoyée avec succès !</string>
+    <string name="msg_call_provider">Appel de %1$s (simulation)</string>
+    <string name="msg_provider_city">Ville : %1$s</string>
+
+    <!-- BookingConfirmationActivity -->
+    <string name="booking_list_title">Demandes reçues</string>
+    <string name="booking_select_hint">Touchez une demande pour la traiter</string>
+    <string name="booking_row_format">%1$s • %2$s • %3$s</string>
+    <string name="booking_row_price_format">%1$s • %2$s MAD</string>
+    <string name="booking_selected_format">Demande de %1$s\n%2$s - %3$s\nStatut : %4$s</string>
+    <string name="hint_prix_final">Prix final convenu (MAD)</string>
+    <string name="status_pending">En attente</string>
+    <string name="status_accepted">Acceptée</string>
+    <string name="status_refused">Refusée</string>
+    <string name="msg_select_request">Veuillez d\'abord choisir une demande</string>
+    <string name="msg_already_processed">Cette demande a déjà été traitée</string>
+    <string name="msg_prix_final_invalid">Veuillez saisir un prix final valide</string>
+    <string name="dialog_accept_title">Accepter la demande</string>
+    <string name="dialog_accept_message">Accepter la demande de %1$s au prix de %2$s MAD ?</string>
+    <string name="dialog_refuse_title">Refuser la demande</string>
+    <string name="dialog_refuse_message">Refuser la demande de %1$s ?</string>
+    <string name="msg_request_accepted">Demande acceptée</string>
+    <string name="msg_request_refused">Demande refusée</string>
+</resources>
